@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Uttam Barman 👋
 
-<!--
-**balajihomoeo/balajihomoeo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Homeopathic Practitioner (Non-Registered)
+- Android App Developer
+- Creator of UBHomeoMateria
+- Passionate about Android apps, homeopathy, and educational technology
 
-Here are some ideas to get you started:
+## My Website
+🌐 https://sites.google.com/view/uttambarman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## LinkedIn
+💼 https://www.linkedin.com/in/uttambarman91
+
+## Current Focus
+- Android Application Development
+- Homeopathy
+- Educational Apps
+- Productivity Tools
+
+Thank you for visiting my profile!
