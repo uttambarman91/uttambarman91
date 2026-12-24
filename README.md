@@ -21,11 +21,14 @@
 Thank you for visiting my profile!
 ## 🚀 Projects
 
-- 📱 UBHomeoMateria — Homeopathic Materia Medica App
-- 📱 UB HomoeoGuide — Homeopathy Learning App
-- 📱 UB Ledger — Personal Record Management App
-- 📱 UB EducationHub — Educational App Platform
-- 📱 UB Explorer — Exploration & Information App
+- 📚 [UBHomeoMateria](https://github.com/uttambarman91/UBHomeoMateria)  
+  Homeopathic Materia Medica Android App
+
+- 🌿 [UBHomoeoGuide](https://github.com/uttambarman91/UBHomoeoGuide)  
+  Homeopathy learning and remedy reference app
+
+- 💼 [UBLedger](https://github.com/uttambarman91/UBLedger)  
+  Personal ledger and record management Android app
 ## 📱 Screenshots
 
 <table>
