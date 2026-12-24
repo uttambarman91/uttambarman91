@@ -19,3 +19,10 @@
 - Productivity Tools
 
 Thank you for visiting my profile!
+## 🚀 Projects
+
+- 📱 UBHomeoMateria — Homeopathic Materia Medica App
+- 📱 UB HomoeoGuide — Homeopathy Learning App
+- 📱 UB Ledger — Personal Record Management App
+- 📱 UB EducationHub — Educational App Platform
+- 📱 UB Explorer — Exploration & Information App
