@@ -46,3 +46,13 @@ Thank you for visiting my profile!
 <td><img src="backup.jpg" width="250"></td>
 </tr>
 </table>
+## 🛠️ Skills
+
+- 📱 Android Development
+- Kotlin
+- Android Studio
+- Firebase
+- Room Database
+- JSON Data Management
+- Git & GitHub
+- UI/UX Design
